@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Game Store Admin</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="manage_games">Manage Games</string>
+    <string name="logout">Logout</string>
+    <string name="search_games">Search games...</string>
+    <string name="search">Search</string>
+    <string name="add_game">Add Game</string>
+    <string name="game_title">Game Title</string>
+    <string name="game_description">Game Description</string>
+    <string name="price">Price</string>
+    <string name="rating">Rating</string>
+    <string name="select_thumbnail">Select Thumbnail</string>
+    <string name="select_screenshots">Select Screenshots</string>
+    <string name="save_game">Save Game</string>
+    <string name="description">Description</string>
+    <string name="screenshots">Screenshots</string>
+</resources>
